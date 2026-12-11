@@ -1,0 +1,285 @@
+CRITICAL - 2026-12-02 06:44:35 --> ErrorException: Undefined variable $employees
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 103.
+ 1 APPPATH\Views\index.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $employees', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 103)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index')
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:45:45 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:45:47 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:45:47 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:24 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:25 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:25 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:26 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:26 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:27 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:27 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:28 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:29 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:30 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:30 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:31 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:32 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:46:33 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-02 06:49:18 --> ErrorException: Undefined array key "startDate"
+[Method: GET, Route: adminpage]
+in APPPATH\Views\index.php on line 109.
+ 1 APPPATH\Views\index.php(109): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "startDate"', 'C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php', 109)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Carandang\\Downloads\\ci4\\app\\Views\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 5 APPPATH\Controllers\Admin.php(475): view('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Carandang\\Downloads\\ci4\\public\\index.php')
