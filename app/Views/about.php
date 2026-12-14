@@ -5,6 +5,23 @@
     <span class="eyebrow">WHO WE ARE</span>
     <h1>About Our Team</h1>
     <p>Three students with a shared interest in technology and development.</p>
+
+    <p>
+            We are a group of Bachelor of Science in Information Systems
+            students from City College of Calapan. We share a common
+            interest in technology, programming, and web development.
+            As students, we continuously explore new ideas and develop
+            our skills to better understand the world of information
+            technology.
+        </p>
+
+        <p>
+            This portfolio website was developed to showcase our
+            knowledge, skills, and understanding of web development,
+            object-oriented programming, and the CodeIgniter 4 framework.
+            It also serves as a platform where we can present our
+            individual backgrounds, technical abilities, and experiences.
+        </p>
 </section>
 
 <section class="section">
