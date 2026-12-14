@@ -12,10 +12,9 @@
         <h2>Group Portfolio Development Team</h2>
 
         <p>
-            We are a group of Bachelor of Science in Information Systems
-            students from City College of Calapan. This website was
-            developed to demonstrate our understanding of web development,
-            object-oriented programming, and the CodeIgniter 4 framework.
+            We are a group of Bachelor of Science in Information Systems students from City College of Calapan. This website was developed to showcase our knowledge, skills, and understanding of web development, object-oriented programming, and the CodeIgniter 4 framework. Through this project, we aim to demonstrate how we apply the concepts and techniques we have learned in our academic journey to create a functional, organized, and user-friendly website.
+
+            As a team, we worked together in planning, designing, and developing this portfolio while sharing our ideas, knowledge, and individual contributions. This project also allowed us to improve our problem-solving, communication, teamwork, and programming skills. It gave us an opportunity to gain practical experience in building web applications and understanding how different components work together in a development environment.
         </p>
     </div>
 
