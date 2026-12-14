@@ -2,29 +2,17 @@
 
 namespace App\Controllers;
 
+use App\Libraries\PortfolioTeam;
+
 class Home extends BaseController
 {
-    public function index(): string
+    public function index()
     {
-        return view('welcome_message');
-    }
+        $team = new PortfolioTeam();
 
-   
-    public function about(){
-    
-        return view('about');
+        return view('home', [
+            'title' => 'Home',
+            'members' => $team->getMembers()
+        ]);
     }
-
-    public function contact(){
-    
-        return view('contact');
-    }
-
-    public function home(){
-    
-        return view('home');
-    }
-
-    
 }
-

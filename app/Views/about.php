@@ -1,14 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>This is About page</h1>
-    <a href="<?=base_url('apage')?>">about</a>
-    <a href="<?=base_url('cpage')?>">contact</a>
-    <a href="<?=base_url('hpage')?>">home</a>
-</body>
-</html>
+
+<?= $this->include('layouts/header') ?>
+
+<section class="page-banner">
+    <span class="eyebrow">WHO WE ARE</span>
+    <h1>About Our Team</h1>
+    <p>Three students with a shared interest in technology and development.</p>
+</section>
+
+<section class="section">
+    <div class="member-grid">
+        <?php foreach ($members as $member): ?>
+            <article class="profile-card">
+
+                <div class="profile-top">
+                    <div class="member-avatar large">
+                        <?= esc($member->getInitials()) ?>
+                    </div>
+
+                    <span class="profile-number">TEAM MEMBER</span>
+                </div>
+
+                <h2><?= esc($member->getName()) ?></h2>
+
+                <p class="member-role">
+                    <?= esc($member->getRole()) ?>
+                </p>
+
+                <p class="course">
+                    <?= esc($member->getCourse()) ?>
+                </p>
+
+                <div class="profile-divider"></div>
+
+                <h4>About Me</h4>
+                <p><?= esc($member->getBio()) ?></p>
+
+                <h4>Skills and Technologies</h4>
+
+                <div class="skill-list">
+                    <?php foreach ($member->getSkills() as $skill): ?>
+                        <span><?= esc($skill) ?></span>
+                    <?php endforeach; ?>
+                </div>
+
+            </article>
+        <?php endforeach; ?>
+    </div>
+</section>
+
+<?= $this->include('layouts/footer') ?>

@@ -6,6 +6,8 @@
         <meta name="author" content="" />
         <title>Dashboard - SB Admin</title>
         <link href="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/style.min.css" rel="stylesheet" />
-        <link href="<?= base_url('admin/css/styles.css')?>" rel="stylesheet" /> 
+        <link href="<?= base_url('admin/css/style.css')?>" rel="stylesheet" /> 
+        <link rel="stylesheet" href="<?= base_url('admin/assets/css/contact.css') ?>">
+        <link rel="stylesheet" href="<?= base_url('admin/assets/css/developer.css') ?>">
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
     </head>

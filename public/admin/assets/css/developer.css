@@ -1,0 +1,273 @@
+
+You sent
+/* =====================================
+   DEVELOPER PAGE (MATCH CONTACT DESIGN)
+===================================== */
+
+.developer-page {
+    background: #f5f8fc;
+    min-height: 100vh;
+    color: #26384d;
+}
+
+/* PAGE BANNER / HERO */
+.page-banner {
+    background: linear-gradient(120deg, #102f50, #245b8d, #367bb3);
+    padding: 90px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-banner::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+    top: -150px;
+    right: 10%;
+}
+
+.page-banner::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+    bottom: -150px;
+    left: 10%;
+}
+
+.page-banner .eyebrow {
+    display: inline-block;
+    color: #b9ddff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.page-banner h1 {
+    color: #ffffff;
+    font-size: 46px;
+    font-weight: 750;
+    margin: 0 0 15px;
+}
+
+.page-banner p {
+    color: #e0edfa;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 580px;
+    margin: auto;
+}
+
+/* MAIN SECTION CONTAINER */
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.developer-intro {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.developer-intro .eyebrow {
+    color: #367bb3;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.developer-intro h2 {
+    color: #173b65;
+    font-size: 34px;
+    margin: 14px 0;
+}
+
+.developer-intro p {
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* DEVELOPER GRID & CARDS */
+.developer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.developer-card {
+    background: #ffffff;
+    border: 1px solid #e5edf5;
+    border-radius: 16px;
+    padding: 35px 28px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(23, 59, 101, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.developer-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(23, 59, 101, 0.12);
+}
+
+.member-avatar {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #173b65, #438bc3);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(47, 109, 165, 0.2);
+}
+
+.developer-card h3 {
+    color: #173b65;
+    font-size: 23px;
+    margin: 0 0 7px;
+}
+
+.developer-card p {
+    color: #367bb3;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.developer-tag {
+    display: inline-block;
+    margin-top: 12px;
+    background: #edf5fd;
+    color: #245b8d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* TECHNOLOGY SECTION */
+.technology-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 25px 75px;
+    text-align: center;
+}
+
+.technology-section .eyebrow {
+    color: #367bb3;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.technology-section h2 {
+    color: #173b65;
+    font-size: 34px;
+    margin: 14px 0 40px;
+}
+
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.technology-card {
+    background: #ffffff;
+    border: 1px solid #e5edf5;
+    border-radius: 16px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 30px rgba(23, 59, 101, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.technology-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(23, 59, 101, 0.12);
+}
+
+.technology-card strong {
+    display: block;
+    color: #173b65;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.technology-card span {
+    color: #718096;
+    font-size: 14px;
+}
+
+/* CTA SECTION */
+.cta-section {
+    max-width: 1200px;
+    margin: 0 auto 75px;
+    padding: 35px 25px;
+    text-align: center;
+    background: #eaf2fa;
+    border-radius: 14px;
+}
+
+.cta-section h2 {
+    color: #173b65;
+    font-size: 24px;
+    margin: 0 0 10px;
+}
+
+.cta-section p {
+    color: #718096;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 950px) {
+    .developer-grid,
+    .technology-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .page-banner {
+        padding: 65px 20px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .section,
+    .technology-section {
+        padding: 50px 18px;
+    }
+
+    .developer-intro h2,
+    .technology-section h2 {
+        font-size: 27px;
+    }
+
+    .developer-grid,
+    .technology-grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        margin: auto;
+    }
+
+    .developer-card,
+    .technology-card {
+        padding: 30px 24px;
+    }
+}
