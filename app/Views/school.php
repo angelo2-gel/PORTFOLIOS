@@ -42,16 +42,21 @@
             <h2>Our Mission</h2>
 
             <p>
-                To foster the intellectual, moral, social, and creative
-                life of students through quality, accessible, and
-                affordable education.
-            </p>
+                In the pursuit of the vision of the City College of Calapan as an educational institution subscribing to the total development of the youth, the following are the mission statements of the City College of Calapan:
+
+              </p>
 
             <ul>
-                <li>Develop the whole human personality.</li>
-                <li>Promote social responsibility and discipline.</li>
-                <li>Provide training in sciences and professions.</li>
-                <li>Promote cultural values and social awareness.</li>
+                <li>A. To foster the intellectual, moral, social, and creative life of its students through quality, accessible and affordable education.
+  </li>
+                <li>B. To provide for a general education that will develop the whole human personality and seek to create a cultural environment that will prepare him to be professionally competent for life.
+  </li>
+                <li> C. To foster awareness of the socio-economic situation, a commitment to its improvement, the development of Civil and Social Responsibility and Discipline.
+  </li>
+                <li>D. To provide training and experiences in the sciences and professions.
+ </li>
+                <li>E. To enhance the promotion of our cultural values and foster social awareness and responsiveness towards the upliftment of the youths of Calapan.
+     </li>
             </ul>
         </article>
 
@@ -60,8 +65,19 @@
             <h2>Our Philosophy</h2>
 
             <p>
-                We create possibilities for lifelong learning.
+                "We create possibilities for lifelong learning.""
             </p>
+        </article>
+
+        <article>
+            <span class="school-icon">04</span>
+            <h2>Our Core Values</h2>
+
+            <p>
+                "Discipline, Literacy, Competency"
+            </p>
+
+            
         </article>
 
     </div>

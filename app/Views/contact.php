@@ -51,7 +51,7 @@
                     <div class="info-icon">✉</div>
                     <div>
                         <small>Email Address</small>
-                        <p>yourname@email.com</p>
+                        <p>gelo@email.com</p>
                     </div>
                 </div>
 
@@ -60,7 +60,7 @@
                     <div>
                         <small>Facebook</small>
                         <a href="#" target="_blank" rel="noopener noreferrer">
-                            View Facebook Profile
+                            angelo carandang
                         </a>
                     </div>
                 </div>
@@ -89,7 +89,7 @@
                     <div class="info-icon">✉</div>
                     <div>
                         <small>Email Address</small>
-                        <p>yourname@email.com</p>
+                        <p>allen@email.com</p>
                     </div>
                 </div>
 
@@ -98,7 +98,7 @@
                     <div>
                         <small>Facebook</small>
                         <a href="#" target="_blank" rel="noopener noreferrer">
-                            View Facebook Profile
+                            allen rayos
                         </a>
                     </div>
                 </div>
@@ -127,7 +127,7 @@
                     <div class="info-icon">✉</div>
                     <div>
                         <small>Email Address</small>
-                        <p>yourname@email.com</p>
+                        <p>rachel@email.com</p>
                     </div>
                 </div>
 
@@ -136,7 +136,7 @@
                     <div>
                         <small>Facebook</small>
                         <a href="#" target="_blank" rel="noopener noreferrer">
-                            View Facebook Profile
+                            rachel macapia
                         </a>
                     </div>
                 </div>
