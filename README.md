@@ -7,7 +7,7 @@ CodeIgniter 4, PHP, HTML, CSS, and JavaScript.
 ## Group Members
 
 1. Carandang, Angelo T.
-2. Rayos, Reric Allen C.
+2. Rayos, Jeric Allen C.
 3. Mcapia, Rachel L.
 
 ## Technologies Used
@@ -54,7 +54,7 @@ php spark serve
 
 Open your browser:
 
-http://localhost:8080
+http://localhost:8081
 
 ## Object-Oriented Programming Concepts
 
@@ -81,18 +81,6 @@ Defines the getMembers() method contract.
 File: app/Libraries/PortfolioTeam.php
 
 Implements PortfolioInterface.
-
-Note: Update the exact line numbers after finalizing the code.
-
-## GitHub Collaboration Rules
-
-- Every member must work on their own branch.
-- No direct commits to main.
-- All changes must be submitted through pull requests.
-- Another member must review and approve the pull request.
-- Each member must complete at least 10 commits across 3 different days.
-- Each member must merge at least 1 pull request.
-- Each member must review at least 1 teammate's pull request.
 
 ## Contact Form
 
