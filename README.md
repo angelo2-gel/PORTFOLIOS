@@ -89,5 +89,8 @@ It does not save submitted information to a database.
 
 ## School Information
 
-The school page displays the Vision, Mission,
-Philosophy, and Core Values of City College of Calapan.
+City College of Calapan (CCC) is a public higher education institution located in Calapan City, Oriental Mindoro, Philippines. It provides quality and accessible education to students and aims to develop knowledgeable, skilled, and responsible individuals.
+
+The institution focuses on academic excellence, personal development, innovation, and community involvement. It offers educational opportunities that help students develop the skills and knowledge needed for their future careers.
+
+As a student of City College of Calapan, I am proud to be part of an institution that encourages learning, creativity, discipline, and leadership.
